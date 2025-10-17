@@ -1,4 +1,4 @@
-# Welcome to your Lovable project
+# Welcome to My project
 
 <img width="1186" height="807" alt="image" src="https://github.com/user-attachments/assets/381bd6c7-779d-4c8e-acdc-5bcfd1905562" />
 
@@ -55,4 +55,5 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+
 
